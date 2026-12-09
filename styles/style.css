@@ -105,7 +105,7 @@
   cursor: pointer;
 }
 
-.header__theme-menu-button:hover {
+.header__theme-menu-button:hover:not(.header__theme-menu-button_active) {
   border-color: var(--menu-hover-color, rgb(255 0 112 / 0.4));
 }
 
@@ -160,10 +160,15 @@
   gap: var(--card-gap, 20px);
 }
 
-.section__title {
-  color: var(--section-title-color, #ff0070);
+.section__title,
+.card__title,
+.gallery__title {
   font-size: var(--font-size, 18px);
   font-weight: bold;
+}
+
+.section__title {
+  color: var(--section-title-color, #ff0070);
 }
 
 .section__content {
@@ -179,11 +184,6 @@
   align-content: start;
   gap: 10px;
   min-inline-size: 0;
-}
-
-.card__title {
-  font-size: var(--font-size, 18px);
-  font-weight: bold;
 }
 
 .card__title_regular {
@@ -214,11 +214,6 @@
 .gallery {
   display: grid;
   gap: var(--gallery-gap, 10px);
-}
-
-.gallery__title {
-  font-size: var(--font-size, 18px);
-  font-weight: bold;
 }
 
 .gallery__images {
